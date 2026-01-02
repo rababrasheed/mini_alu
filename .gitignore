@@ -1,0 +1,7 @@
+# Simulation outputs
+results/
+*.vcd
+sim.out
+
+# macOS junk
+.DS_Store
