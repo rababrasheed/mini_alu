@@ -1,5 +1,13 @@
 #!/bin/bash
+set -e
 
-# TODO: compile Verilog files
-# TODO: run simulation
-# TODO: open waveform viewer
+# Compile RTL + testbench into a simulation executable
+iverilog -g2012 \
+    -o alu_sim \
+    ../rtl/alu.v \
+    ../tb/alu_tb.v
+
+# Run the simulation (generates VCD file)
+vvp alu_sim
+
+
